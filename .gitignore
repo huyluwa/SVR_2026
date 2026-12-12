@@ -1,0 +1,13 @@
+desktop.ini
+.vs/
+out/
+build/
+CMakeUserPresets.json
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+~$*.docx
